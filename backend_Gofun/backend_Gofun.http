@@ -1,0 +1,11 @@
+@backend_Gofun_HostAddress = http://localhost:5119
+
+GET {{backend_Gofun_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{backend_Gofun_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
